@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    font-family: "Poppins", sans-serif;
+}
+
+/* Weather Card */
+.card {
+    width: 340px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: #fff;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Input + Button */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #0077ff;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #e3f0ff;
+}
+
+/* Result */
+#result {
+    margin-top: 10px;
+    font-size: 18px;
+    min-height: 70px;
+}
+
+/* Fade Animation */
+.fade {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
